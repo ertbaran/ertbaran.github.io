@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The K: World of Emotions</title>
+<meta name="description" content="A single-player 3D puzzle adventure for Windows PC. A discarded machine escapes a factory that manufactures emotions.">
+<link rel="canonical" href="https://ertbaran.github.io/thek/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The K: World of Emotions">
+<meta property="og:description" content="A discarded machine escapes a factory that manufactures emotions.">
+<meta property="og:url" content="https://ertbaran.github.io/thek/">
+<meta property="og:image" content="https://ertbaran.github.io/thek/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0e13">
+<style>
+:root{color-scheme:dark;--bg:#0b0e13;--text:#eef0ee;--muted:#a9b0b8;--line:#272d36;--warm:#f2bd5c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:18px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+img,video{display:block;width:100%;height:auto}
+a{color:var(--warm)}
+a:focus-visible{outline:3px solid var(--warm);outline-offset:4px}
+.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+.hero{position:relative;min-height:min(88vh,820px);display:flex;align-items:flex-end;background:url(hero.jpg) 18vw 40%/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(to top,var(--bg) 2%,rgba(11,14,19,0) 45%),linear-gradient(to right,var(--bg) 18vw,rgba(11,14,19,.75) 32vw,rgba(11,14,19,0) 58vw)}
+.hero .wrap{position:relative;padding:48px 0 56px}
+h1{margin:0;font-size:clamp(3.6rem,12vw,7.5rem);line-height:.95;font-weight:600;letter-spacing:-.02em}
+h1 span{display:block;margin-top:14px;font-size:clamp(1.25rem,3.4vw,2rem);font-weight:400;letter-spacing:0;line-height:1.2}
+.lead{max-width:21em;margin:22px 0 28px;font-size:clamp(1.1rem,2.2vw,1.3rem)}
+.btn{display:inline-block;padding:13px 24px;border-radius:6px;background:var(--warm);color:#1a1306;font-weight:600;text-decoration:none}
+.btn:hover{background:#ffd07a}
+.facts{margin:20px 0 0;color:var(--muted);font-size:1rem}
+section{padding:72px 0 0}
+h2{margin:0 0 20px;font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.15;font-weight:600}
+h3{margin:0 0 6px;font-size:1.2rem}
+p{margin:0 0 1em;max-width:40em}
+video{border-radius:8px;background:#000;aspect-ratio:16/9}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.row img,.shots img{border-radius:8px}
+.chapters{margin:0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.chapters li{display:grid;grid-template-columns:15em 1fr;gap:24px;padding:22px 0;border-bottom:1px solid var(--line)}
+.chapters p{margin:0;color:var(--muted);max-width:42em}
+.shots{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+figure{margin:0}
+figcaption{padding:8px 0 10px;color:var(--muted);font-size:.95rem}
+.list{margin:0;padding-left:1.2em;max-width:42em}
+.list li{margin-bottom:.5em}
+footer{margin-top:80px;padding:36px 0 56px;border-top:1px solid var(--line);color:var(--muted)}
+footer p{margin:0 0 .4em}
+@media(max-width:760px){
+ body{font-size:17px}
+ section{padding-top:56px}
+ .row,.shots{grid-template-columns:1fr;gap:24px}
+ .shots{gap:10px}
+ .chapters li{grid-template-columns:1fr;gap:4px}
+ .hero{min-height:0;background-size:auto 400px;background-position:47% 0}
+ .hero::before{background:linear-gradient(to bottom,rgba(11,14,19,0) 260px,var(--bg) 400px)}
+ .hero .wrap{padding-top:370px}
+ .lead{max-width:none}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<h1>The K<span>World of Emotions</span></h1>
+<p class="lead">A discarded machine escapes a factory that manufactures emotions. To open each door, it has to live through the human memories those emotions were taken from.</p>
+<a class="btn" href="#trailer">Watch the trailer</a>
+<p class="facts">Single-player 3D puzzle adventure for Windows PC. In development with Unity 6.</p>
+</div></header>
+<main class="wrap">
+<section id="trailer">
+<h2>Trailer</h2>
+<video controls playsinline preload="metadata" poster="gallery.jpg" aria-label="The K: World of Emotions gameplay trailer"><source src="trailer.mp4" type="video/mp4"><a href="trailer.mp4">Open the trailer</a></video>
+</section>
+<section><div class="row">
+<div>
+<h2>The factory says K is empty</h2>
+<p>K is a small box-shaped carrier on its way to be scrapped. It disagrees with the paperwork: it can still feel something.</p>
+<p>The first rooms are honest machinery. You lift loads, hold down a floor plate and balance a beam. Then you connect a glass capsule to a console, and the factory disappears. You are in a kitchen, making tea for two, and only one person is sitting at the table.</p>
+<p>Moving a box opens a door. Moving a cup tells you who is missing.</p>
+</div>
+<img src="table.jpg" width="1600" height="900" loading="lazy" alt="Someone asleep at a kitchen table set with two cups, with the factory visible behind her">
+</div></section>
+<section>
+<h2>The playable demo</h2>
+<ol class="chapters">
+<li><h3>Disposal</h3><p>K falls from the disposal line and uses maintenance loads to open a weight-controlled door.</p></li>
+<li><h3>Recovery</h3><p>A balance puzzle where distance matters as much as weight.</p></li>
+<li><h3>Quality Control</h3><p>Five playable memories from one life. The exit opens only for someone who can prove they are not a robot.</p></li>
+<li><h3>Off the Rails</h3><p>A machine filled with fear hunts K across a bridge. Break its gaze, lure it into traps, and keep the fear as an ability.</p></li>
+</ol>
+</section>
+<section>
+<h2>Screenshots</h2>
+<div class="shots">
+<figure><img src="gallery.jpg" width="1600" height="900" loading="lazy" alt="Glass-walled factory line fitting emotions into box-shaped machines"><figcaption>The emotion production line</figcaption></figure>
+<figure><img src="kitchen.jpg" width="1600" height="900" loading="lazy" alt="A person sitting alone at a kitchen table at sunset"><figcaption>A memory of waiting</figcaption></figure>
+<figure><img src="radio.jpg" width="1600" height="900" loading="lazy" alt="A child at a workbench with an old radio"><figcaption>Repairing a grandfather's radio</figcaption></figure>
+<figure><img src="quality.jpg" width="1600" height="900" loading="lazy" alt="K standing at a console beside a glass emotion capsule"><figcaption>Quality Control</figcaption></figure>
+<figure><img src="siphon.jpg" width="1600" height="900" loading="lazy" alt="Purple fear energy bursting from a tracked machine beside K"><figcaption>Facing the fear machine</figcaption></figure>
+<figure><img src="exit.jpg" width="1600" height="900" loading="lazy" alt="K near the exit with an orange sky behind the factory"><figcaption>The way out</figcaption></figure>
+</div>
+</section>
+<section>
+<h2>Features</h2>
+<ul class="list">
+<li>Physical puzzles built on carrying, balancing and connecting objects</li>
+<li>Emotions you handle as objects: carry them, live inside them, and decide what to call them</li>
+<li>A quiet, readable story told through playable memories</li>
+<li>Keyboard and mouse or controller</li>
+<li>English and Turkish</li>
+</ul>
+</section>
+<section>
+<h2>Release</h2>
+<p>The four demo chapters will become the opening of a twelve-chapter story. The full game is planned for Steam on Windows on 20 January 2028.</p>
+</section>
+</main>
+<footer><div class="wrap">
+<p>Contact: <a href="mailto:ertbaran.dev@gmail.com">ertbaran.dev@gmail.com</a></p>
+<p>All images and video are captured from the game in development.</p>
+<p>© 2026 Ertuğrul Baran</p>
+</div></footer>
+</body>
+</html>
