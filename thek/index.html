@@ -4,124 +4,201 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The K: World of Emotions</title>
-<meta name="description" content="A single-player 3D puzzle adventure for Windows PC. A discarded machine escapes a factory that manufactures emotions.">
+<meta name="description" content="A single-player 3D puzzle adventure for Windows PC. A small box escapes a factory that takes people's feelings and stores them in glass.">
 <link rel="canonical" href="https://ertbaran.github.io/thek/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="The K: World of Emotions">
-<meta property="og:description" content="A discarded machine escapes a factory that manufactures emotions.">
+<meta property="og:description" content="The factory says Kimo is empty. Kimo remembers someone.">
 <meta property="og:url" content="https://ertbaran.github.io/thek/">
-<meta property="og:image" content="https://ertbaran.github.io/thek/hero.jpg">
+<meta property="og:image" content="https://ertbaran.github.io/thek/img/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0b0e13">
+<meta name="theme-color" content="#0d0b18">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='2' width='28' height='28' rx='7' fill='%23f1ecdd'/%3E%3Crect x='6' y='6' width='20' height='18' rx='4' fill='%230d0b18'/%3E%3Cpath d='M12 12v3M20 12v3M12 18q4 4 8 0' stroke='%23f1ecdd' stroke-width='2' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500&family=Chakra+Petch:wght@500&display=swap">
 <style>
-:root{color-scheme:dark;--bg:#0b0e13;--text:#eef0ee;--muted:#a9b0b8;--line:#272d36;--warm:#f2bd5c}
-*{box-sizing:border-box}
+:root{color-scheme:dark;--night:#0d0b18;--shell:#f1ecdd;--soft:#b9b4c6;--line:#2c2840;--home:#ecdcbb;--ink:#2a1c12;--gut:max(5vw,20px)}
+*{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font:18px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
-img,video{display:block;width:100%;height:auto}
-a{color:var(--warm)}
-a:focus-visible{outline:3px solid var(--warm);outline-offset:4px}
-.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
-.hero{position:relative;min-height:min(88vh,820px);display:flex;align-items:flex-end;background:url(hero.jpg) 18vw 40%/cover no-repeat}
-.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(to top,var(--bg) 2%,rgba(11,14,19,0) 45%),linear-gradient(to right,var(--bg) 18vw,rgba(11,14,19,.75) 32vw,rgba(11,14,19,0) 58vw)}
-.hero .wrap{position:relative;padding:48px 0 56px}
-h1{margin:0;font-size:clamp(3.6rem,12vw,7.5rem);line-height:.95;font-weight:600;letter-spacing:-.02em}
-h1 span{display:block;margin-top:14px;font-size:clamp(1.25rem,3.4vw,2rem);font-weight:400;letter-spacing:0;line-height:1.2}
-.lead{max-width:21em;margin:22px 0 28px;font-size:clamp(1.1rem,2.2vw,1.3rem)}
-.btn{display:inline-block;padding:13px 24px;border-radius:6px;background:var(--warm);color:#1a1306;font-weight:600;text-decoration:none}
-.btn:hover{background:#ffd07a}
-.facts{margin:20px 0 0;color:var(--muted);font-size:1rem}
-section{padding:72px 0 0}
-h2{margin:0 0 20px;font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.15;font-weight:600}
-h3{margin:0 0 6px;font-size:1.2rem}
-p{margin:0 0 1em;max-width:40em}
-video{border-radius:8px;background:#000;aspect-ratio:16/9}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
-.row img,.shots img{border-radius:8px}
-.chapters{margin:0;padding:0;list-style:none;border-top:1px solid var(--line)}
-.chapters li{display:grid;grid-template-columns:15em 1fr;gap:24px;padding:22px 0;border-bottom:1px solid var(--line)}
-.chapters p{margin:0;color:var(--muted);max-width:42em}
-.shots{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+body{margin:0;background:var(--night);color:var(--shell);font:400 18px/1.6 Barlow,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+img,video{display:block;max-width:100%;height:auto}
+h1,h2,h3{margin:0;font-family:"Chakra Petch","Segoe UI",sans-serif;font-weight:500;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(2rem,4.4vw,3.5rem);letter-spacing:-.01em}
+h3{font-size:1.4rem}
+p{margin:0;max-width:36em;text-wrap:pretty}
+a{color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.in{width:min(1320px,100% - 2*var(--gut));margin-inline:auto}
+
+nav{position:absolute;z-index:2;inset:0 0 auto;padding:22px var(--gut);display:flex;justify-content:flex-end;gap:clamp(18px,3vw,40px);font-weight:500;font-size:1rem}
+nav a{text-decoration:none;padding:10px 0;text-shadow:0 1px 12px #0d0b18}
+nav a:hover{text-decoration:underline;text-underline-offset:6px}
+
+.hero{position:relative;height:100svh;min-height:600px;max-height:1200px;display:flex;align-items:flex-end;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 60%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,var(--night),#0d0b1800 34%),linear-gradient(to right,#0d0b18d9,#0d0b1800 55%)}
+.hero>div{position:relative;z-index:1;padding-bottom:clamp(48px,9vh,110px)}
+h1{font-size:clamp(5rem,13vw,12rem);line-height:.82;letter-spacing:-.03em}
+h1 span{display:block;margin-top:.75em;font-size:clamp(1.3rem,2.3vw,2.1rem);line-height:1.1;letter-spacing:0}
+.hero p{margin:22px 0 32px;max-width:25em;font-size:clamp(1.1rem,1.5vw,1.3rem)}
+.btn{display:inline-block;padding:14px 28px;border-radius:10px;background:var(--shell);color:var(--night);font-weight:500;text-decoration:none}
+.btn:hover{background:#fff}
+
+.say{padding:clamp(88px,13vw,190px) 0;display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(28px,6vw,96px);align-items:end}
+.say div p+p{margin-top:1em}
+.say p{color:var(--soft)}
+
+.full{position:relative}
+.full>img{width:100%;height:min(92vh,56.25vw);min-height:440px;object-fit:cover}
+
+.do{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,1.6vw,24px);padding:clamp(72px,10vw,150px) 0}
+.do img,.do video{width:100%;aspect-ratio:9/15;object-fit:cover;border-radius:14px;background:#16132a}
+.do h3{margin:20px 0 6px}
+.do p{color:var(--soft);font-size:1.05rem;line-height:1.5}
+
+.home{background:var(--home);color:var(--ink)}
+.home .full>img{height:min(96vh,50vw)}
+.home .in{padding:clamp(64px,8vw,120px) 0}
+.home .top{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(24px,6vw,96px);align-items:end;margin-bottom:clamp(40px,5vw,72px)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2vw,28px)}
 figure{margin:0}
-figcaption{padding:8px 0 10px;color:var(--muted);font-size:.95rem}
-.list{margin:0;padding-left:1.2em;max-width:42em}
-.list li{margin-bottom:.5em}
-footer{margin-top:80px;padding:36px 0 56px;border-top:1px solid var(--line);color:var(--muted)}
-footer p{margin:0 0 .4em}
-@media(max-width:760px){
+.pair img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:25% 50%;border-radius:14px}
+figcaption{margin-top:16px;max-width:30em}
+figcaption b{display:block;font:500 1.4rem/1.2 "Chakra Petch","Segoe UI",sans-serif;margin-bottom:4px}
+
+.foe{position:relative;min-height:min(100vh,1000px);display:flex;align-items:flex-end;overflow:hidden}
+.foe>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.foe::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,var(--night),#0d0b1800 60%)}
+.foe .in{position:relative;z-index:1;padding:60vh 0 clamp(48px,7vw,96px);display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(20px,6vw,96px);align-items:end}
+
+.sec{padding:clamp(80px,10vw,150px) 0 0}
+.sec>h2{margin-bottom:clamp(28px,4vw,56px)}
+.ch{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(36px,4vw,64px) clamp(16px,2vw,28px)}
+.ch img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px}
+.ch h3{margin:18px 0 4px}
+.ch p{color:var(--soft)}
+#trailer video{width:100%;aspect-ratio:16/9;border-radius:14px;background:#000}
+.note{margin-top:14px;color:var(--soft);font-size:1rem}
+
+.out{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(28px,6vw,96px);padding:clamp(80px,10vw,150px) 0}
+.out>div p{margin-top:20px;color:var(--soft)}
+dl{margin:0}
+dl div{display:grid;grid-template-columns:8em 1fr;gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+dl div:last-child{border-bottom:1px solid var(--line)}
+dt{color:var(--soft)}
+dd{margin:0}
+footer{border-top:1px solid var(--line);padding:32px var(--gut) 44px;display:flex;flex-wrap:wrap;gap:8px 40px;justify-content:space-between;color:var(--soft);font-size:1rem}
+footer a{color:var(--shell)}
+
+@media(max-width:900px){
+ .say,.home .top,.foe .in,.out{grid-template-columns:1fr;align-items:start}
+ .do{grid-template-columns:1fr 1fr;row-gap:40px}
+}
+@media(max-width:600px){
  body{font-size:17px}
- section{padding-top:56px}
- .row,.shots{grid-template-columns:1fr;gap:24px}
- .shots{gap:10px}
- .chapters li{grid-template-columns:1fr;gap:4px}
- .hero{min-height:0;background-size:auto 400px;background-position:47% 0}
- .hero::before{background:linear-gradient(to bottom,rgba(11,14,19,0) 260px,var(--bg) 400px)}
- .hero .wrap{padding-top:370px}
- .lead{max-width:none}
+ nav{justify-content:space-between;padding-block:12px}
+ .hero img{object-position:50% 0;height:66%}
+ .hero::after{background:linear-gradient(to top,var(--night) 35%,#0d0b1800 60%)}
+ .hero p{margin:16px 0 24px}
+ h1{font-size:5.4rem}
+ .full>img,.home .full>img{height:auto;min-height:0;aspect-ratio:4/3}
+ .home .full>img{object-position:85% 50%}
+ .do h3{font-size:1.15rem;margin-top:14px}
+ .do p{font-size:1rem}
+ .pair,.ch{grid-template-columns:1fr;gap:36px}
+ .foe{display:block;min-height:0}
+ .foe>img{position:static;height:auto;aspect-ratio:1;object-position:42% 40%}
+ .foe::after{display:none}
+ .foe .in{padding:28px 0 0}
+ dl div{grid-template-columns:6.5em 1fr}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header class="hero"><div class="wrap">
+<header class="hero">
+<nav aria-label="Main"><a href="#story">Story</a><a href="#memories">Memories</a><a href="#chapters">Demo</a><a href="#trailer">Trailer</a></nav>
+<picture><source media="(max-width:600px)" srcset="img/hero-m.webp"><img src="img/hero.webp" width="1920" height="1080" fetchpriority="high" alt="Kimo, a small white box with a smiling screen for a face, beside a tall factory door lit in violet"></picture>
+<div class="in">
 <h1>The K<span>World of Emotions</span></h1>
-<p class="lead">A discarded machine escapes a factory that manufactures emotions. To open each door, it has to live through the human memories those emotions were taken from.</p>
+<p>A puzzle adventure about a small box, a factory that bottles feelings, and someone worth remembering.</p>
 <a class="btn" href="#trailer">Watch the trailer</a>
-<p class="facts">Single-player 3D puzzle adventure for Windows PC. In development with Unity 6.</p>
-</div></header>
-<main class="wrap">
-<section id="trailer">
-<h2>Trailer</h2>
-<video controls playsinline preload="metadata" poster="gallery.jpg" aria-label="The K: World of Emotions gameplay trailer"><source src="trailer.mp4" type="video/mp4"><a href="trailer.mp4">Open the trailer</a></video>
-</section>
-<section><div class="row">
-<div>
-<h2>The factory says K is empty</h2>
-<p>K is a small box-shaped carrier on its way to be scrapped. It disagrees with the paperwork: it can still feel something.</p>
-<p>The first rooms are honest machinery. You lift loads, hold down a floor plate and balance a beam. Then you connect a glass capsule to a console, and the factory disappears. You are in a kitchen, making tea for two, and only one person is sitting at the table.</p>
-<p>Moving a box opens a door. Moving a cup tells you who is missing.</p>
 </div>
-<img src="table.jpg" width="1600" height="900" loading="lazy" alt="Someone asleep at a kitchen table set with two cups, with the factory visible behind her">
-</div></section>
-<section>
-<h2>The playable demo</h2>
-<ol class="chapters">
-<li><h3>Disposal</h3><p>K falls from the disposal line and uses maintenance loads to open a weight-controlled door.</p></li>
-<li><h3>Recovery</h3><p>A balance puzzle where distance matters as much as weight.</p></li>
-<li><h3>Quality Control</h3><p>Five playable memories from one life. The exit opens only for someone who can prove they are not a robot.</p></li>
-<li><h3>Off the Rails</h3><p>A machine filled with fear hunts K across a bridge. Break its gaze, lure it into traps, and keep the fear as an ability.</p></li>
+</header>
+
+<main>
+<section class="in say" id="story">
+<h2>The factory says Kimo is empty. Kimo remembers someone.</h2>
+<div>
+<p>The K takes feelings from people and seals them in glass. Whatever is left over goes to disposal, and Kimo is on that line.</p>
+<p>Getting out means crossing the plant room by room, and living through the memories it was built on.</p>
+</div>
+</section>
+
+<div class="full"><img src="img/reserve.webp" width="1920" height="1080" loading="lazy" alt="Kimo standing before four glass tanks filled with green, red, blue and violet energy"></div>
+
+<section class="in do" aria-label="How it plays">
+<div><img src="img/carry.webp" width="608" height="1080" loading="lazy" alt="Kimo on the balance platform in the recovery hall"><h3>Carry and balance</h3><p>Lift loads, weigh them against each other and see the door answer.</p></div>
+<div><video src="clip/still.mp4" poster="clip/still.jpg" width="608" height="1080" muted loop playsinline preload="none" aria-label="Kimo tucks in its feet, turns off its face and passes for an ordinary box"></video><h3>Pass for a box</h3><p>Tuck in your feet, switch off your face. The robots only count what looks empty.</p></div>
+<div><video src="clip/boxes.mp4" poster="clip/boxes.jpg" width="608" height="1080" muted loop playsinline preload="none" aria-label="Boxes with different faces move along the emotion production line"></video><h3>Watch the line</h3><p>Joy, sadness, anger and fear, fitted into boxes behind glass.</p></div>
+<div><video src="clip/sample.mp4" poster="clip/sample.jpg" width="608" height="1080" muted loop playsinline preload="none" aria-label="Glass sample capsules in the memory archive"></video><h3>Open a sample</h3><p>Each capsule holds a memory. Step inside, then decide what to call it.</p></div>
+</section>
+
+<section class="home" id="memories">
+<div class="full"><img src="img/cup.webp" width="1920" height="960" loading="lazy" alt="Someone asleep at a kitchen table laid with two cups, the factory visible behind them"></div>
+<div class="in">
+<div class="top"><h2>Tea for two, and one empty chair</h2><p>Connect a capsule and the factory falls away. You are in somebody’s kitchen, at a station, at a workbench. The puzzles become small things done by hand, and the story is in what you touch.</p></div>
+<div class="pair">
+<figure><img src="img/station.webp" width="1920" height="1000" loading="lazy" alt="Ali laughing in a station waiting room beside a sign that reads Welcome Ali"><figcaption><b>The station</b>Save a seat, watch the board, and answer a whistle you know.</figcaption></figure>
+<figure><img src="img/radio.webp" width="1920" height="1000" loading="lazy" alt="An old wooden radio on a workbench"><figcaption><b>The radio</b>Repair a grandfather’s radio and turn the dial until his song comes through.</figcaption></figure>
+</div>
+</div>
+</section>
+
+<section class="foe">
+<img src="img/collector.webp" width="1920" height="1080" loading="lazy" alt="The Collector, a violet machine on legs with a glowing tank, looming over Kimo on a dark bridge">
+<div class="in"><h2>The Collector is full of other people’s fear</h2><p>It hunts by light, then by sound. Stay quiet, trick its arm into a pillar, get close, and pull out the hose that feeds it.</p></div>
+</section>
+
+<section class="in sec" id="chapters">
+<h2>Four chapters in the demo</h2>
+<ol class="ch">
+<li><img src="img/disposal.webp" width="1280" height="720" loading="lazy" alt="Kimo awake on the disposal hall floor"><h3>Disposal</h3><p>Wake up among the discarded boxes and get past the count.</p></li>
+<li><img src="img/recovery.webp" width="1280" height="720" loading="lazy" alt="The recovery hall with its balance platform and emotion tanks"><h3>Recovery</h3><p>A balance where distance matters as much as weight.</p></li>
+<li><img src="img/quality.webp" width="1280" height="720" loading="lazy" alt="The Quality Control hall with a warm kitchen behind glass"><h3>Quality Control</h3><p>Five memories, and a door that opens only for those who feel.</p></li>
+<li><img src="img/bridge.webp" width="1280" height="720" loading="lazy" alt="The Collector’s arm caught on a pillar as Kimo runs across the bridge"><h3>Off the Rails</h3><p>One bridge, one way out, and the Collector in between.</p></li>
 </ol>
 </section>
-<section>
-<h2>Screenshots</h2>
-<div class="shots">
-<figure><img src="gallery.jpg" width="1600" height="900" loading="lazy" alt="Glass-walled factory line fitting emotions into box-shaped machines"><figcaption>The emotion production line</figcaption></figure>
-<figure><img src="kitchen.jpg" width="1600" height="900" loading="lazy" alt="A person sitting alone at a kitchen table at sunset"><figcaption>A memory of waiting</figcaption></figure>
-<figure><img src="radio.jpg" width="1600" height="900" loading="lazy" alt="A child at a workbench with an old radio"><figcaption>Repairing a grandfather's radio</figcaption></figure>
-<figure><img src="quality.jpg" width="1600" height="900" loading="lazy" alt="K standing at a console beside a glass emotion capsule"><figcaption>Quality Control</figcaption></figure>
-<figure><img src="siphon.jpg" width="1600" height="900" loading="lazy" alt="Purple fear energy bursting from a tracked machine beside K"><figcaption>Facing the fear machine</figcaption></figure>
-<figure><img src="exit.jpg" width="1600" height="900" loading="lazy" alt="K near the exit with an orange sky behind the factory"><figcaption>The way out</figcaption></figure>
-</div>
+
+<section class="in sec" id="trailer">
+<h2>Trailer</h2>
+<video controls playsinline preload="none" poster="img/trailer.webp" aria-label="The K: World of Emotions gameplay trailer"><source src="trailer.mp4" type="video/mp4"></video>
+<p class="note">Recorded on 17 December 2026. The pictures on this page are from newer builds.</p>
 </section>
-<section>
-<h2>Features</h2>
-<ul class="list">
-<li>Physical puzzles built on carrying, balancing and connecting objects</li>
-<li>Emotions you handle as objects: carry them, live inside them, and decide what to call them</li>
-<li>A quiet, readable story told through playable memories</li>
-<li>Keyboard and mouse or controller</li>
-<li>English and Turkish</li>
-</ul>
-</section>
-<section>
-<h2>Release</h2>
-<p>The four demo chapters will become the opening of a twelve-chapter story. The full game is planned for Steam on Windows on 20 January 2028.</p>
+
+<section class="in out">
+<div><h2>Coming to Steam</h2><p>The demo’s four chapters open a twelve-chapter story. The full game is planned for 20 January 2028.</p></div>
+<dl>
+<div><dt>Platform</dt><dd>Windows PC</dd></div>
+<div><dt>Players</dt><dd>Single-player</dd></div>
+<div><dt>Controls</dt><dd>Keyboard and mouse, or controller</dd></div>
+<div><dt>Languages</dt><dd>English and Turkish</dd></div>
+<div><dt>Status</dt><dd>In development with Unity 6</dd></div>
+</dl>
 </section>
 </main>
-<footer><div class="wrap">
-<p>Contact: <a href="mailto:ert.baran@gmail.com">ert.baran@gmail.com</a></p>
-<p>All images and video are captured from the game in development.</p>
-<p>© 2026 Ertuğrul Baran</p>
-</div></footer>
+
+<footer><span>© 2026 Ertuğrul Baran</span><span>All images are captured from the game in development.</span><a href="mailto:ert.baran@gmail.com">ert.baran@gmail.com</a></footer>
+
+<script>
+{
+const clips=document.querySelectorAll('.do video');
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
+ const seen=new IntersectionObserver(list=>{for(const e of list)e.isIntersecting?e.target.play().catch(()=>{}):e.target.pause()},{threshold:.25});
+ clips.forEach(v=>seen.observe(v));
+}
+}
+</script>
 </body>
 </html>
