@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The K: World of Emotions</title>
-<meta name="description" content="A single-player 3D puzzle adventure for Windows PC. A small box escapes a factory that takes people's feelings and stores them in glass.">
+<meta name="description" content="A 3D puzzle adventure for Windows PC. A factory takes people's feelings while they sleep. One small box it threw away still remembers someone, and wants to know who.">
 <link rel="canonical" href="https://ertbaran.github.io/thek/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="The K: World of Emotions">
@@ -56,7 +56,7 @@ h1 span{display:block;margin-top:.75em;font-size:clamp(1.3rem,2.3vw,2.1rem);line
 .asleep img{border-radius:14px}
 .asleep p{margin-top:20px;color:var(--soft)}
 
-.do{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,1.6vw,24px);padding:clamp(72px,10vw,150px) 0}
+.do{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,1.6vw,24px)}
 .do img,.do video{width:100%;aspect-ratio:9/15;object-fit:cover;border-radius:14px;background:#16132a}
 .do h3{margin:20px 0 6px}
 .do p{color:var(--soft);font-size:1.05rem;line-height:1.5}
@@ -70,6 +70,9 @@ figure{margin:0}
 .pair img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:25% 50%;border-radius:14px}
 figcaption{margin-top:16px;max-width:30em}
 figcaption b{display:block;font:500 1.4rem/1.2 "Chakra Petch","Segoe UI",sans-serif;margin-bottom:4px}
+
+.then{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,3vw,48px);margin-top:clamp(40px,5vw,72px)}
+.then h3{margin-bottom:6px}
 
 .foe{position:relative;min-height:min(100vh,1000px);display:flex;align-items:flex-end;overflow:hidden}
 .foe>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
@@ -98,10 +101,11 @@ footer a{color:var(--shell)}
 @media(max-width:900px){
  .say,.asleep,.home .top,.foe .in,.out{grid-template-columns:1fr;align-items:start}
  .do{grid-template-columns:1fr 1fr;row-gap:40px}
+ .then{grid-template-columns:1fr}
 }
 @media(max-width:600px){
  body{font-size:17px}
- nav{justify-content:space-between;padding-block:12px}
+ nav{justify-content:space-between;gap:8px;padding-block:12px}
  .hero img{object-position:50% 0;height:66%}
  .hero::after{background:linear-gradient(to top,var(--night) 35%,#0d0b1800 60%)}
  .hero p{margin:16px 0 24px}
@@ -122,12 +126,12 @@ footer a{color:var(--shell)}
 </head>
 <body>
 <header class="hero">
-<nav aria-label="Main"><a href="#story">Story</a><a href="#memories">Memories</a><a href="#chapters">Demo</a><a href="#trailer">Trailer</a></nav>
+<nav aria-label="Main"><a href="#story">Story</a><a href="#memories">Memories</a><a href="#play">Gameplay</a><a href="#chapters">Demo</a><a href="#trailer">Trailer</a></nav>
 <picture><source media="(max-width:600px)" srcset="img/hero2-m.webp"><img src="img/hero2.webp" width="1920" height="1080" fetchpriority="high" alt="Kimo, a small white box with a screen for a face, smiles and winks beside a tall factory door lit in violet"></picture>
 <picture><source media="(max-width:600px) and (prefers-reduced-motion:reduce)" srcset="img/wink-m.svg"><source media="(prefers-reduced-motion:reduce)" srcset="img/wink.svg"><source media="(max-width:600px)" srcset="img/face-m.svg?2"><img src="img/face.svg?2" width="1920" height="1080" fetchpriority="high" alt=""></picture>
 <div class="in">
 <h1>The K<span>World of Emotions</span></h1>
-<p>A puzzle adventure about a small box, a factory that bottles feelings, and someone worth remembering.</p>
+<p>A factory takes people’s feelings while they sleep. One small box it threw away still remembers someone.</p>
 <a class="btn" href="#trailer">Watch the trailer</a>
 </div>
 </header>
@@ -136,8 +140,8 @@ footer a{color:var(--shell)}
 <section class="in say" id="story">
 <h2>The factory says Kimo is empty. Kimo remembers someone.</h2>
 <div>
-<p>The K takes feelings from people and seals them in glass. Whatever is left over goes to disposal, and Kimo is on that line.</p>
-<p>Getting out means crossing the plant room by room, and living through the memories it was built on.</p>
+<p>Kimo is a box, one of thousands made in a factory called The K. The machines found no feeling inside, so Kimo was sent to be crushed.</p>
+<p>They were wrong. Kimo remembers a person, but not who it is, or why. To find out, Kimo has to get out of the factory.</p>
 </div>
 </section>
 
@@ -145,39 +149,55 @@ footer a{color:var(--shell)}
 
 <section class="in asleep">
 <img src="img/sleeper.webp" width="1440" height="900" loading="lazy" alt="Kimo looks through glass at someone asleep under a funnel of blue energy">
-<div><h2>Behind the tanks, people sleep</h2><p>A funnel hangs over every bed. What they feel goes up the pipe, into the glass, and down into the boxes.</p></div>
+<div><h2>The feelings are taken from people</h2><p>They lie asleep behind the tanks. The K draws out their joy, sadness, anger and fear, stores it in glass, and presses it into boxes.</p></div>
 </section>
 
-<section class="in do" aria-label="How it plays">
-<div><video src="clip/carry.mp4" poster="clip/carry.jpg" width="608" height="1080" muted loop playsinline preload="none" aria-label="Kimo walks through the factory holding a box overhead with two glowing arms"></video><h3>Carry</h3><p>Lift loads with arms made of light, and put them where the factory needs weight.</p></div>
-<div><video src="clip/still.mp4" poster="clip/still.jpg" width="608" height="1080" muted loop playsinline preload="none" aria-label="Kimo tucks in its feet, turns off its face and passes for an ordinary box"></video><h3>Pass for a box</h3><p>Tuck in your feet, switch off your face. The robots only count what looks empty.</p></div>
-<div><video src="clip/press.mp4" poster="clip/press.jpg" width="608" height="1080" muted loop playsinline preload="none" aria-label="A box with a sad face rolls past the tanks on the emotion production line"></video><h3>Watch the line</h3><p>Boxes come in blank. A press gives each one joy, sadness, anger or fear.</p></div>
-<div><video src="clip/capsule.mp4" poster="clip/capsule.jpg" width="608" height="1080" muted loop playsinline preload="none" aria-label="Kimo holds a glass capsule overhead beneath a great stained window"></video><h3>Open a sample</h3><p>Each capsule holds a memory. Step inside, then decide what to call it.</p></div>
+<section class="in say">
+<h2>The way out opens only for those who can feel</h2>
+<div>
+<p>So Kimo has to prove it. The factory keeps its samples as memories sealed in capsules, and Kimo steps inside them, one after another.</p>
+<p>They belong to strangers. They should mean nothing to a box. Yet to Kimo, they feel familiar.</p>
+</div>
 </section>
 
 <section class="home" id="memories">
 <div class="full"><img src="img/tea.webp" width="1920" height="960" loading="lazy" alt="Someone asleep at a kitchen table laid with two cups, the factory visible behind them"></div>
 <div class="in">
-<div class="top"><h2>Tea for two, and one empty chair</h2><p>Connect a capsule and the factory falls away. You are in somebody’s kitchen, at a station, at a workbench. The puzzles become small things done by hand, and the story is in what you touch.</p></div>
+<div class="top"><h2>Two friends. One of them never came home.</h2><p>The memories tell one story: Ali, and the childhood friend who waits for him.</p></div>
 <div class="pair">
-<figure><img src="img/station.webp" width="1920" height="1000" loading="lazy" alt="Ali laughing in a station waiting room beside a sign that reads Welcome Ali"><figcaption><b>The station</b>Save a seat, watch the board, and answer a whistle you know.</figcaption></figure>
-<figure><img src="img/signal.webp" width="1920" height="1000" loading="lazy" alt="An old wooden radio glows on a workbench under a sign that reads Signal found"><figcaption><b>The radio</b>Repair a grandfather’s radio and turn the dial until his song comes through.</figcaption></figure>
+<figure><img src="img/signal.webp" width="1920" height="1000" loading="lazy" alt="An old wooden radio glows on a workbench under a sign that reads Signal found"><figcaption><b>The radio</b>Ali tries to fix his grandfather’s radio. It fails again and again, and he does not give up.</figcaption></figure>
+<figure><img src="img/station.webp" width="1920" height="1000" loading="lazy" alt="Ali laughing in a station waiting room beside a sign that reads Welcome Ali"><figcaption><b>The station</b>After three years away, Ali comes home. His friend has saved him a seat.</figcaption></figure>
+</div>
+<div class="then">
+<div><h3>The stolen work</h3><p>Ali spends three nights on a machine. Someone else puts their name on it.</p></div>
+<div><h3>The night shift</h3><p>Ali finds out that the capsules are filled from people. Then the power goes out.</p></div>
+<div><h3>The second cup</h3><p>Ali said he would be back before his tea got cold. His friend still pours it every evening.</p></div>
 </div>
 </div>
 </section>
 
 <section class="foe">
 <img src="img/drain.webp" width="1920" height="1080" loading="lazy" alt="The Collector, a rail machine with a glowing violet tank, stretches its long arm toward the rooms where people sleep">
-<div class="in"><h2>The Collector is full of other people’s fear</h2><p>It drinks from the sleepers beside the bridge. Trick its claw into a post and tear off a hose. Then the lights go out, it hunts by sound, and an alarm clock is your best friend.</p></div>
+<div class="in"><h2>The Collector is full of other people’s fear</h2><p>It feeds on the sleepers beside the last bridge, and it stands between Kimo and the gate. Trick its claw into a post, tear off its hoses, and wake the people it feeds on.</p></div>
+</section>
+
+<section class="in sec" id="play">
+<h2>How you play</h2>
+<div class="do">
+<div><video src="clip/carry.mp4" poster="clip/carry.jpg" width="608" height="1080" muted loop playsinline preload="none" aria-label="Kimo walks through the factory holding a box overhead with two glowing arms"></video><h3>Carry</h3><p>Lift loads with arms made of light, and put them where the factory needs weight.</p></div>
+<div><video src="clip/still.mp4" poster="clip/still.jpg" width="608" height="1080" muted loop playsinline preload="none" aria-label="Kimo tucks in its feet, turns off its face and passes for an ordinary box"></video><h3>Pass for a box</h3><p>Tuck in your feet, switch off your face. The robots only count what looks empty.</p></div>
+<div><video src="clip/press.mp4" poster="clip/press.jpg" width="608" height="1080" muted loop playsinline preload="none" aria-label="A box with a sad face rolls past the tanks on the emotion production line"></video><h3>Watch the line</h3><p>Boxes come in blank. A press gives each one joy, sadness, anger or fear.</p></div>
+<div><video src="clip/capsule.mp4" poster="clip/capsule.jpg" width="608" height="1080" muted loop playsinline preload="none" aria-label="Kimo holds a glass capsule overhead beneath a great stained window"></video><h3>Open a sample</h3><p>Each capsule holds a memory. Step inside, then decide what to call it.</p></div>
+</div>
 </section>
 
 <section class="in sec" id="chapters">
 <h2>Four chapters in the demo</h2>
 <ol class="ch">
-<li><img src="img/disposal.webp" width="1280" height="720" loading="lazy" alt="Kimo awake on the disposal hall floor"><h3>Disposal</h3><p>Wake up among the discarded boxes and get past the count.</p></li>
-<li><img src="img/hall-balance.webp" width="1280" height="720" loading="lazy" alt="Kimo in a wide, high hall with a great balance at its centre"><h3>Recovery</h3><p>A balance where distance matters as much as weight.</p></li>
-<li><img src="img/hall-window.webp" width="1280" height="720" loading="lazy" alt="Kimo carries a capsule through Quality Control, under a half-round window lit blue, green, red and violet"><h3>Quality Control</h3><p>Five memories. Each one lights another pane of the great window.</p></li>
-<li><img src="img/duel.webp" width="1280" height="720" loading="lazy" alt="The Collector’s light finds Kimo beside a post on the bridge, with a guard waiting at the gate"><h3>Off the Rails</h3><p>One bridge, the Collector in the middle, and a guard at the gate.</p></li>
+<li><img src="img/disposal.webp" width="1280" height="720" loading="lazy" alt="Kimo awake on the disposal hall floor"><h3>Disposal</h3><p>Kimo wakes among the boxes waiting to be crushed, and slips away from the guards.</p></li>
+<li><img src="img/hall-balance.webp" width="1280" height="720" loading="lazy" alt="Kimo in a wide, high hall with a great balance at its centre"><h3>Recovery</h3><p>Past the sleepers, a giant balance holds the next door shut.</p></li>
+<li><img src="img/hall-window.webp" width="1280" height="720" loading="lazy" alt="Kimo carries a capsule through Quality Control, under a half-round window lit blue, green, red and violet"><h3>Quality Control</h3><p>Five memories to live through. Each one lights a pane of the great window.</p></li>
+<li><img src="img/duel.webp" width="1280" height="720" loading="lazy" alt="The Collector’s light finds Kimo beside a post on the bridge, with a guard waiting at the gate"><h3>Off the Rails</h3><p>The Collector holds the bridge. Behind the gate waits the first clue.</p></li>
 </ol>
 </section>
 
@@ -188,7 +208,7 @@ footer a{color:var(--shell)}
 </section>
 
 <section class="in out">
-<div><h2>Coming to Steam</h2><p>The demo’s four chapters open a twelve-chapter story. The full game is planned for 20 January 2028.</p></div>
+<div><h2>Coming to Steam</h2><p>Who does Kimo remember? The demo’s four chapters open a twelve-chapter story. The full game is planned for 20 January 2028.</p></div>
 <dl>
 <div><dt>Platform</dt><dd>Windows PC</dd></div>
 <div><dt>Players</dt><dd>Single-player</dd></div>
