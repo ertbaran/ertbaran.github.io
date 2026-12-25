@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The K: World of Emotions</title>
+<meta name="description" content="Windows için 3B bulmaca macera oyunu. Bir fabrika, insanların duygularını onlar uyurken alıyor. Çöpe attığı küçük bir kutu hâlâ birini hatırlıyor ve onun kim olduğunu öğrenmek istiyor.">
+<link rel="canonical" href="https://ertbaran.github.io/thek/tr/">
+<link rel="alternate" hreflang="en" href="https://ertbaran.github.io/thek/">
+<link rel="alternate" hreflang="tr" href="https://ertbaran.github.io/thek/tr/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The K: World of Emotions">
+<meta property="og:description" content="Fabrikaya göre Kimo boş. Ama Kimo birini hatırlıyor.">
+<meta property="og:url" content="https://ertbaran.github.io/thek/tr/">
+<meta property="og:image" content="https://ertbaran.github.io/thek/img/share.jpg?2">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0d0b18">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='2' width='28' height='28' rx='7' fill='%23f1ecdd'/%3E%3Crect x='6' y='6' width='20' height='18' rx='4' fill='%230d0b18'/%3E%3Cpath d='M12 12v3M20 12v3M12 18q4 4 8 0' stroke='%23f1ecdd' stroke-width='2' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500&family=Chakra+Petch:wght@500&display=swap">
+<style>
+:root{color-scheme:dark;--night:#0d0b18;--shell:#f1ecdd;--soft:#b9b4c6;--line:#2c2840;--home:#ecdcbb;--ink:#2a1c12;--gut:max(5vw,20px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--shell);font:400 18px/1.6 Barlow,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+img,video{display:block;max-width:100%;height:auto}
+h1,h2,h3{margin:0;font-family:"Chakra Petch","Segoe UI",sans-serif;font-weight:500;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(2rem,4.4vw,3.5rem);letter-spacing:-.01em}
+h3{font-size:1.4rem}
+p{margin:0;max-width:36em;text-wrap:pretty}
+a{color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.in{width:min(1320px,100% - 2*var(--gut));margin-inline:auto}
+
+nav{position:absolute;z-index:2;inset:0 0 auto;padding:22px var(--gut);display:flex;justify-content:flex-end;gap:clamp(18px,3vw,40px);font-weight:500;font-size:1rem}
+nav a{text-decoration:none;padding:10px 0;text-shadow:0 1px 12px #0d0b18}
+nav a:hover{text-decoration:underline;text-underline-offset:6px}
+
+.hero{position:relative;height:100svh;min-height:600px;max-height:1200px;display:flex;align-items:flex-end;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 60%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,var(--night),#0d0b1800 34%),linear-gradient(to right,#0d0b18d9,#0d0b1800 55%)}
+.hero>div{position:relative;z-index:1;padding-bottom:clamp(48px,9vh,110px)}
+h1{font-size:clamp(5rem,13vw,12rem);line-height:.82;letter-spacing:-.03em}
+h1 span{display:block;margin-top:.75em;font-size:clamp(1.3rem,2.3vw,2.1rem);line-height:1.1;letter-spacing:0}
+.hero p{margin:22px 0 32px;max-width:25em;font-size:clamp(1.1rem,1.5vw,1.3rem)}
+.btn{display:inline-block;padding:14px 28px;border-radius:10px;background:var(--shell);color:var(--night);font-weight:500;text-decoration:none}
+.btn:hover{background:#fff}
+.btn.line{background:none;color:var(--shell);box-shadow:inset 0 0 0 1.5px var(--shell)}
+.go{display:flex;flex-wrap:wrap;gap:12px}
+.btn.line:hover{background:#f1ecdd22}
+.demo{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(36px,6vw,96px)}
+.demo h2+p{margin-top:20px}
+.demo p,.demo li{color:var(--soft)}
+.demo .btn{margin:28px 0 14px}
+.demo ol{margin:14px 0 0;padding-left:1.3em;max-width:36em}
+.demo li+li{margin-top:8px}
+.demo h3{margin-top:40px}
+.demo dl{margin-top:4px}
+.demo h3+p{margin-top:12px}
+.demo b{color:var(--shell);font-weight:500}
+
+.say{padding:clamp(88px,13vw,190px) 0;display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(28px,6vw,96px);align-items:end}
+.past{padding-bottom:0}
+.say div p+p{margin-top:1em}
+.say p{color:var(--soft)}
+
+.full{position:relative}
+.full>img{width:100%;height:min(92vh,56.25vw);min-height:440px;object-fit:cover}
+
+.asleep{padding:clamp(72px,10vw,150px) 0 0;display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(28px,6vw,96px);align-items:center}
+.asleep img{border-radius:14px}
+.asleep p{margin-top:20px;color:var(--soft)}
+
+.do{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,1.6vw,24px)}
+.do img,.do video{width:100%;aspect-ratio:9/15;object-fit:cover;border-radius:14px;background:#16132a}
+.do h3{margin:20px 0 6px}
+.do p{color:var(--soft);font-size:1.05rem;line-height:1.5}
+
+.home{background:var(--home);color:var(--ink)}
+.home .full>img{height:min(96vh,50vw)}
+.home .in{padding:clamp(64px,8vw,120px) 0}
+.home .top{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(24px,6vw,96px);align-items:end;margin-bottom:clamp(40px,5vw,72px)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2vw,28px)}
+figure{margin:0}
+.pair img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:25% 50%;border-radius:14px}
+figcaption{margin-top:16px;max-width:30em}
+figcaption b{display:block;font:500 1.4rem/1.2 "Chakra Petch","Segoe UI",sans-serif;margin-bottom:4px}
+
+.then{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,3vw,48px);margin-top:clamp(40px,5vw,72px)}
+.then h3{margin-bottom:6px}
+
+.foe{position:relative;min-height:min(100vh,1000px);display:flex;align-items:flex-end;overflow:hidden}
+.foe>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.foe::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,var(--night),#0d0b1800 60%)}
+.foe .in{position:relative;z-index:1;padding:60vh 0 clamp(48px,7vw,96px);display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(20px,6vw,96px);align-items:end}
+
+.sec{padding:clamp(80px,10vw,150px) 0 0}
+.sec>h2{margin-bottom:clamp(28px,4vw,56px)}
+.act{margin-bottom:clamp(24px,3vw,40px)}
+.act h3,.acts h3{font-size:clamp(1.4rem,2vw,1.8rem)}
+.act p,.acts p{margin-top:10px;color:var(--soft)}
+.sec .next{font-size:clamp(1.6rem,3vw,2.4rem);margin-top:clamp(64px,7vw,104px)}
+.acts{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(28px,3vw,48px);margin-top:clamp(24px,3vw,40px)}
+.act .names,.acts .names{color:var(--shell)}
+.powers{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(20px,2.4vw,40px)}
+.powers h3{font-size:clamp(1.8rem,3vw,2.6rem);color:var(--c)}
+.powers p{margin-top:10px;color:var(--soft)}
+.ch{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(36px,4vw,64px) clamp(16px,2vw,28px)}
+.ch img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px}
+.ch h3{margin:18px 0 4px}
+.ch p{color:var(--soft)}
+#trailer video{width:100%;aspect-ratio:16/9;border-radius:14px;background:#000}
+.note{margin-top:14px;color:var(--soft);font-size:1rem}
+
+.out{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(28px,6vw,96px);padding:clamp(80px,10vw,150px) 0}
+.out>div p{margin-top:20px;color:var(--soft)}
+dl{margin:0}
+dl div{display:grid;grid-template-columns:8em 1fr;gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+dl div:last-child{border-bottom:1px solid var(--line)}
+dt{color:var(--soft)}
+dd{margin:0}
+footer{border-top:1px solid var(--line);padding:32px var(--gut) 44px;display:flex;flex-wrap:wrap;gap:8px 40px;justify-content:space-between;color:var(--soft);font-size:1rem}
+footer a{color:var(--shell)}
+.lang{display:flex;gap:18px}
+.lang [aria-current]{color:var(--shell);font-weight:500}
+
+@media(max-width:900px){
+ .say,.asleep,.home .top,.foe .in,.out,.demo{grid-template-columns:1fr;align-items:start}
+ .do{grid-template-columns:1fr 1fr;row-gap:40px}
+ .then,.acts{grid-template-columns:1fr}
+ .powers{grid-template-columns:1fr 1fr}
+}
+@media(max-width:600px){
+ body{font-size:17px}
+ nav{justify-content:space-between;gap:8px;padding-block:12px}
+ .hero img{object-position:50% 0;height:66%}
+ .hero::after{background:linear-gradient(to top,var(--night) 35%,#0d0b1800 60%)}
+ .hero p{margin:16px 0 24px}
+ h1{font-size:5.4rem}
+ .go .btn{padding-inline:20px}
+ .full>img,.home .full>img{height:auto;min-height:0;aspect-ratio:4/3}
+ .home .full>img{object-position:85% 50%}
+ .do h3{font-size:1.15rem;margin-top:14px}
+ .do p{font-size:1rem}
+ .pair,.ch{grid-template-columns:1fr;gap:36px}
+ .foe{display:block;min-height:0}
+ .foe>img{position:static;height:auto;aspect-ratio:1;object-position:12% 40%}
+ .foe::after{display:none}
+ .foe .in{padding:28px 0 0}
+ dl div{grid-template-columns:6.5em 1fr}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero">
+<nav aria-label="Ana menü"><a href="#story">Hikâye</a><a href="#memories">Anılar</a><a href="#play">Oynanış</a><a href="#chapters">Bölümler</a><a href="#demo">Demo</a></nav>
+<picture><source media="(max-width:600px)" srcset="../img/hero2-m.webp"><img src="../img/hero2.webp" width="1920" height="1080" fetchpriority="high" alt="Yüzü ekran olan küçük beyaz kutu Kimo, mor ışıklı yüksek bir fabrika kapısının yanında gülümseyip göz kırpıyor"></picture>
+<picture><source media="(max-width:600px) and (prefers-reduced-motion:reduce)" srcset="../img/wink-m.svg"><source media="(prefers-reduced-motion:reduce)" srcset="../img/wink.svg"><source media="(max-width:600px)" srcset="../img/face-m.svg?2"><img src="../img/face.svg?2" width="1920" height="1080" fetchpriority="high" alt=""></picture>
+<div class="in">
+<h1>The K<span>World of Emotions</span></h1>
+<p>Bir fabrika, insanların duygularını onlar uyurken alıyor. Çöpe attığı küçük bir kutu hâlâ birini hatırlıyor.</p>
+<div class="go"><a class="btn" href="#demo">Demoyu oyna</a><a class="btn line" href="#trailer">Fragmanı izle</a></div>
+</div>
+</header>
+
+<main>
+<section class="in say" id="story">
+<h2>Fabrikaya göre Kimo boş. Ama Kimo birini hatırlıyor.</h2>
+<div>
+<p>Kimo, The K adlı fabrikada üretilen binlerce kutudan biri. Makineler içinde hiç duygu bulamadı ve onu ezilmeye gönderdi.</p>
+<p>Yanıldılar. Kimo birini hatırlıyor ama kim olduğunu da neden hatırladığını da bilmiyor. Öğrenmek için önce kaçması, sonra fabrikanın hiçbir kutunun inmediği kadar derinine inmesi ve sonunda onu durdurması gerek.</p>
+</div>
+</section>
+
+<div class="full"><img src="../img/line.webp" width="1920" height="1080" loading="lazy" alt="Kimo, renkli preslerin dev cam tanklardan kutuları doldurduğu uzun üretim hattının yanında yürüyor"></div>
+
+<section class="in say past">
+<h2>The K eskiden her duyguyu satardı</h2>
+<div>
+<p>O zamanlar burada insanlar çalışır, ürettiklerini de insanlar alırdı. Duyguların bazısı gönüllü verilirdi. Bazısı değil.</p>
+<p>Şimdi hatta robotlar var, geriye birkaç insan çalışan kaldı. Satılan duygular giderek azalıyor ve kimse nedenini söylemiyor.</p>
+</div>
+</section>
+
+<section class="in asleep">
+<img src="../img/sleeper.webp" width="1440" height="900" loading="lazy" alt="Kimo, mavi bir enerji hunisinin altında uyuyan birine camın ardından bakıyor">
+<div><h2>Duygular insanlardan alınıyor</h2><p>Tankların arkasında uyuyorlar. The K onların mutluluğunu, hüznünü, öfkesini ve korkusunu çekiyor, camda saklıyor ve kutulara basıyor.</p></div>
+</section>
+
+<section class="in say">
+<h2>Çıkış yalnız hissedebilenlere açılıyor</h2>
+<div>
+<p>Kimo’nun bunu kanıtlaması gerek. Fabrika numunelerini kapsüllere kapatılmış anılar olarak saklıyor ve Kimo sırayla bu anıların içine giriyor.</p>
+<p>Anılar yabancılara ait. Bir kutuya hiçbir şey ifade etmemeleri gerekirdi. Ama Kimo’ya tanıdık geliyorlar.</p>
+</div>
+</section>
+
+<section class="home" id="memories">
+<div class="full"><img src="../img/tea.webp" width="1920" height="960" loading="lazy" alt="İki fincan konmuş mutfak masasında uyuyakalmış biri, arkasında fabrika görünüyor"></div>
+<div class="in">
+<div class="top"><h2>İki arkadaş. Biri eve hiç dönmedi.</h2><p>Anılar tek bir hikâyeyi anlatıyor: Ali’yi ve onu bekleyen çocukluk arkadaşını. Beş parçası demoda. Üçü fabrikanın derinliklerinde bekliyor.</p></div>
+<div class="pair">
+<figure><img src="../img/signal.webp" width="1920" height="1000" loading="lazy" alt="Tezgâhtaki eski ahşap radyo, sinyalin bulunduğunu bildiren yazının altında parlıyor"><figcaption><b>Radyo</b>Ali, dedesinin radyosunu onarmaya çalışıyor. Radyo defalarca susuyor ama Ali vazgeçmiyor.</figcaption></figure>
+<figure><img src="../img/station.webp" width="1920" height="1000" loading="lazy" alt="Ali, istasyonun bekleme salonunda “Hoş geldin Ali” yazısının yanında gülüyor"><figcaption><b>İstasyon</b>Ali üç yıl sonra eve dönüyor. Arkadaşı ona yer ayırmış.</figcaption></figure>
+</div>
+<div class="then">
+<div><h3>Çalınan emek</h3><p>Ali bir makine için üç gece uğraşıyor. Üzerine başkası kendi adını yazıyor.</p></div>
+<div><h3>Gece vardiyası</h3><p>Ali, kapsüllerin insanlardan doldurulduğunu öğreniyor. Sonra elektrik kesiliyor.</p></div>
+<div><h3>İkinci fincan</h3><p>Ali, çayı soğumadan döneceğini söylemişti. Arkadaşı o çayı hâlâ her akşam dolduruyor.</p></div>
+</div>
+</div>
+</section>
+
+<section class="foe">
+<img src="../img/drain.webp" width="1920" height="1080" loading="lazy" alt="Mor tankı parlayan raylı makine İstifçi, uzun kolunu insanların uyuduğu odalara uzatıyor">
+<div class="in"><h2>İstifçi başkalarının korkusuyla dolu</h2><p>Son köprünün yanında uyuyanlardan besleniyor ve Kimo ile kapının arasında duruyor. Pençesini bir direğe saplat, hortumlarını sök ve beslendiği insanları uyandır.</p></div>
+</section>
+
+<section class="in sec" id="play">
+<h2>Nasıl oynanıyor</h2>
+<div class="do">
+<div><video src="../clip/carry.mp4" poster="../clip/carry.jpg" width="608" height="1080" muted loop playsinline preload="none" aria-label="Kimo, ışıktan iki koluyla başının üstünde bir kutu taşıyarak fabrikada yürüyor"></video><h3>Taşı</h3><p>Yükleri ışıktan kollarla kaldır, fabrikanın ağırlık istediği yere koy.</p></div>
+<div><video src="../clip/still.mp4" poster="../clip/still.jpg" width="608" height="1080" muted loop playsinline preload="none" aria-label="Kimo ayaklarını içeri çekip yüzünü kapatıyor ve sıradan bir kutu gibi görünüyor"></video><h3>Kutu taklidi yap</h3><p>Ayaklarını çek, yüzünü kapat. Robotlar yalnız boş görünenleri sayıyor.</p></div>
+<div><video src="../clip/press.mp4" poster="../clip/press.jpg" width="608" height="1080" muted loop playsinline preload="none" aria-label="Üzgün yüzlü bir kutu, duygu üretim hattında tankların önünden geçiyor"></video><h3>Hattı izle</h3><p>Kutular boş geliyor. Bir pres her birine mutluluk, hüzün, öfke ya da korku veriyor.</p></div>
+<div><video src="../clip/capsule.mp4" poster="../clip/capsule.jpg" width="608" height="1080" muted loop playsinline preload="none" aria-label="Kimo, büyük renkli pencerenin altında cam bir kapsülü başının üstünde tutuyor"></video><h3>Numuneyi aç</h3><p>Her kapsülde bir anı var. İçine gir, sonra hangi duygu olduğuna karar ver.</p></div>
+</div>
+</section>
+
+<section class="in sec" id="chapters">
+<h2>On iki bölüm, tek soru: Kimo kimi hatırlıyor?</h2>
+<div class="act"><h3>Kaçış</h3><p class="names">1–4. bölümler, demoda oynanabilir</p><p>Kimo yalnızca çıkmak istiyor ve duyguların nereden geldiğini öğreniyor.</p></div>
+<ol class="ch">
+<li><img src="../img/disposal.webp" width="1280" height="720" loading="lazy" alt="Kimo, imha salonunun zemininde uyanık"><h3>İmha</h3><p>Kimo, ezilmeyi bekleyen kutuların arasında uyanıyor ve nöbetçilerden kaçıyor.</p></li>
+<li><img src="../img/hall-balance.webp" width="1280" height="720" loading="lazy" alt="Kimo, ortasında büyük bir terazi duran geniş ve yüksek bir salonda"><h3>Denge</h3><p>Uyuyanların ötesinde, dev bir terazi sıradaki kapıyı kapalı tutuyor.</p></li>
+<li><img src="../img/hall-window.webp" width="1280" height="720" loading="lazy" alt="Kimo, mavi, yeşil, kırmızı ve mor ışıyan yarım daire pencerenin altında, Kalite Denetimi’nde kapsül taşıyor"><h3>Kalite Denetimi</h3><p>Yaşanacak beş anı. Her biri büyük pencerenin bir camını aydınlatıyor.</p></li>
+<li><img src="../img/duel.webp" width="1280" height="720" loading="lazy" alt="İstifçi’nin ışığı köprüde bir direğin yanındaki Kimo’yu buluyor, kapıda bir gardiyan bekliyor"><h3>Raydan Çıkan</h3><p>Köprü İstifçi’nin elinde. İlk ipucu kapının ardında bekliyor.</p></li>
+</ol>
+<h3 class="next">Ve tam oyunda</h3>
+<div class="acts">
+<div><h3>Aşağı iniş</h3><p class="names">5–7. bölümler: Dağıtım, Bakım, Soğuk Depo</p><p>Kapı dışarı açılmıyor. Kimo nereye gittiklerini öğrenmek için kapsüllerin peşine düşüyor, kayıp bir partinin izini buluyor ve insanların buraya nasıl getirildiğini görüyor.</p></div>
+<div><h3>Gerçek</h3><p class="names">8–10. bölümler: Gözlem, Toplama, Kontrol Merkezi</p><p>Kimo camın arkasına geçiyor, uyuyanların odalarına giden hatları kesmeye başlıyor ve baştan beri kimi hatırladığını öğreniyor.</p></div>
+<div><h3>Eve dönüş</h3><p class="names">11 ve 12. bölümler: Durdurma, Çıkış</p><p>Kimo fabrikayı durduruyor. Masasında iki fincan duran bir mutfakta ise kapı çalıyor.</p></div>
+</div>
+</section>
+
+<section class="in sec" id="powers">
+<h2>Kimo ne hissederse onu kullanabilir</h2>
+<div class="act"><p>İlki korku ve şimdiden demoda. Diğerleri tam oyunda geliyor.</p></div>
+<div class="powers">
+<div style="--c:#b283ff"><h3>Korku</h3><p>İstifçi’den alınıyor. Robotları korkutup kaçırıyor.</p></div>
+<div style="--c:#ff6d68"><h3>Öfke</h3><p>Sıkışmış makineleri zorla çalıştırıyor ama yakındaki her şeyi uyandırıyor.</p></div>
+<div style="--c:#7aa2ff"><h3>Hüzün</h3><p>Geçilemeyecek kadar hızlı olanı yavaşlatıyor.</p></div>
+<div style="--c:#6fd98a"><h3>Mutluluk</h3><p>Robotları Kimo’nun istediği yere çekiyor.</p></div>
+</div>
+</section>
+
+<section class="in sec demo" id="demo">
+<div>
+<h2>Demoyu oyna</h2>
+<p>İlk dört bölüm, ücretsiz. 64 bit Windows 10 ve 11 için. Hesap açmak ya da kurulum yapmak gerekmiyor.</p>
+<a class="btn" href="https://github.com/ertbaran/ertbaran.github.io/releases/download/thek-demo-0.1/TheK_Demo_Windows.zip">Windows için indir</a>
+<p class="note">ZIP dosyası, 324 MB. Güncelleme: 25 Aralık 2026.</p>
+<h3>Başlamak için</h3>
+<ol>
+<li>ZIP dosyasına sağ tıkla ve Tümünü Ayıkla’yı seç.</li>
+<li>Klasörü aç ve <b>TheK_Demo.exe</b> dosyasını çalıştır.</li>
+<li>Demo henüz imzalı değil, bu yüzden Windows ilk açılışta durdurabilir. Ek bilgi’yi, ardından Yine de çalıştır’ı seç.</li>
+<li>Yavaş çalışırsa Seçenekler, Görüntü bölümünden Görsel kalite ayarını Performans yap.</li>
+</ol>
+<h3>Nasıl geçtiğini anlat</h3>
+<p>Nerede takıldın? Neyi anlamadın? Aklında ne kaldı? <a href="mailto:ert.baran@gmail.com?subject=The%20K%20demo%20geri%20bildirim">ert.baran@gmail.com</a> adresine yaz. Ekran görüntüsü eklersen daha iyi olur.</p>
+</div>
+<div>
+<dl>
+<div><dt>Yürü</dt><dd>W A S D ya da sol çubuk</dd></div>
+<div><dt>Bak</dt><dd>Fare ya da sağ çubuk</dd></div>
+<div><dt>Koş</dt><dd>Shift ya da sol çubuğa bas</dd></div>
+<div><dt>Zıpla</dt><dd>Boşluk ya da A</dd></div>
+<div><dt>Etkileşim, taşıma</dt><dd>E ya da X</dd></div>
+<div><dt>Baş üstüne kaldır</dt><dd>R ya da Y</dd></div>
+<div><dt>Boş kutu taklidi</dt><dd>Ctrl’yi basılı tut ya da sağ çubuğa bas</dd></div>
+<div><dt>Seslen</dt><dd>Q ya da LB</dd></div>
+<div><dt>Duraklat, ayarlar</dt><dd>Esc ya da Menü</dd></div>
+</dl>
+<p class="note">Oyun kolu tuşları Xbox adlarıyla yazıldı. Oyun İngilizce ve Türkçe.</p>
+</div>
+</section>
+
+<section class="in sec" id="trailer">
+<h2>Fragman</h2>
+<video controls playsinline preload="none" poster="../img/trailer.webp" aria-label="The K: World of Emotions oynanış fragmanı"><source src="../trailer.mp4" type="video/mp4"></video>
+<p class="note">17 Aralık 2026’da kaydedildi. Bu sayfadaki görüntüler daha yeni sürümlerden.</p>
+</section>
+
+<section class="in out">
+<div><h2>Steam’e geliyor</h2><p>Demo ilk dört bölümden oluşuyor. On iki bölümün tamamını içeren oyun 2028’in ilk çeyreği için planlanıyor.</p></div>
+<dl>
+<div><dt>Platform</dt><dd>Windows PC</dd></div>
+<div><dt>Oyuncu</dt><dd>Tek kişilik</dd></div>
+<div><dt>Kontrol</dt><dd>Klavye ve fare ya da oyun kolu</dd></div>
+<div><dt>Diller</dt><dd>Şimdilik İngilizce ve Türkçe</dd></div>
+<div><dt>Durum</dt><dd>Geliştiriliyor</dd></div>
+</dl>
+</section>
+</main>
+
+<footer><span>© 2026 Ertuğrul Baran</span><span>Görüntüler geliştirme aşamasındaki oyundan.</span><a href="mailto:ert.baran@gmail.com">ert.baran@gmail.com</a><div class="lang"><a href="../" lang="en" hreflang="en">English</a><span aria-current="true">Türkçe</span></div></footer>
+
+<script>
+{
+const clips=document.querySelectorAll('.do video');
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
+ const seen=new IntersectionObserver(list=>{for(const e of list)e.isIntersecting?e.target.play().catch(()=>{}):e.target.pause()},{threshold:.25});
+ clips.forEach(v=>seen.observe(v));
+}
+}
+</script>
+</body>
+</html>
