@@ -44,6 +44,19 @@ h1 span{display:block;margin-top:.75em;font-size:clamp(1.3rem,2.3vw,2.1rem);line
 .hero p{margin:22px 0 32px;max-width:25em;font-size:clamp(1.1rem,1.5vw,1.3rem)}
 .btn{display:inline-block;padding:14px 28px;border-radius:10px;background:var(--shell);color:var(--night);font-weight:500;text-decoration:none}
 .btn:hover{background:#fff}
+.btn.line{background:none;color:var(--shell);box-shadow:inset 0 0 0 1.5px var(--shell)}
+.go{display:flex;flex-wrap:wrap;gap:12px}
+.btn.line:hover{background:#f1ecdd22}
+.demo{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(36px,6vw,96px)}
+.demo h2+p{margin-top:20px}
+.demo p,.demo li{color:var(--soft)}
+.demo .btn{margin:28px 0 14px}
+.demo ol{margin:14px 0 0;padding-left:1.3em;max-width:36em}
+.demo li+li{margin-top:8px}
+.demo h3{margin-top:40px}
+.demo dl{margin-top:4px}
+.demo h3+p{margin-top:12px}
+.demo b{color:var(--shell);font-weight:500}
 
 .say{padding:clamp(88px,13vw,190px) 0;display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(28px,6vw,96px);align-items:end}
 .past{padding-bottom:0}
@@ -109,7 +122,7 @@ footer{border-top:1px solid var(--line);padding:32px var(--gut) 44px;display:fle
 footer a{color:var(--shell)}
 
 @media(max-width:900px){
- .say,.asleep,.home .top,.foe .in,.out{grid-template-columns:1fr;align-items:start}
+ .say,.asleep,.home .top,.foe .in,.out,.demo{grid-template-columns:1fr;align-items:start}
  .do{grid-template-columns:1fr 1fr;row-gap:40px}
  .then,.acts{grid-template-columns:1fr}
  .powers{grid-template-columns:1fr 1fr}
@@ -121,6 +134,7 @@ footer a{color:var(--shell)}
  .hero::after{background:linear-gradient(to top,var(--night) 35%,#0d0b1800 60%)}
  .hero p{margin:16px 0 24px}
  h1{font-size:5.4rem}
+ .go .btn{padding-inline:20px}
  .full>img,.home .full>img{height:auto;min-height:0;aspect-ratio:4/3}
  .home .full>img{object-position:85% 50%}
  .do h3{font-size:1.15rem;margin-top:14px}
@@ -137,13 +151,13 @@ footer a{color:var(--shell)}
 </head>
 <body>
 <header class="hero">
-<nav aria-label="Main"><a href="#story">Story</a><a href="#memories">Memories</a><a href="#play">Gameplay</a><a href="#chapters">Chapters</a><a href="#trailer">Trailer</a></nav>
+<nav aria-label="Main"><a href="#story">Story</a><a href="#memories">Memories</a><a href="#play">Gameplay</a><a href="#chapters">Chapters</a><a href="#demo">Demo</a></nav>
 <picture><source media="(max-width:600px)" srcset="img/hero2-m.webp"><img src="img/hero2.webp" width="1920" height="1080" fetchpriority="high" alt="Kimo, a small white box with a screen for a face, smiles and winks beside a tall factory door lit in violet"></picture>
 <picture><source media="(max-width:600px) and (prefers-reduced-motion:reduce)" srcset="img/wink-m.svg"><source media="(prefers-reduced-motion:reduce)" srcset="img/wink.svg"><source media="(max-width:600px)" srcset="img/face-m.svg?2"><img src="img/face.svg?2" width="1920" height="1080" fetchpriority="high" alt=""></picture>
 <div class="in">
 <h1>The K<span>World of Emotions</span></h1>
 <p>A factory takes people’s feelings while they sleep. One small box it threw away still remembers someone.</p>
-<a class="btn" href="#trailer">Watch the trailer</a>
+<div class="go"><a class="btn" href="#demo">Play the demo</a><a class="btn line" href="#trailer">Watch the trailer</a></div>
 </div>
 </header>
 
@@ -235,6 +249,38 @@ footer a{color:var(--shell)}
 <div style="--c:#ff6d68"><h3>Anger</h3><p>Forces jammed machines to move, and wakes everything nearby.</p></div>
 <div style="--c:#7aa2ff"><h3>Sadness</h3><p>Slows whatever moves too fast to pass.</p></div>
 <div style="--c:#6fd98a"><h3>Joy</h3><p>Draws robots close, exactly where Kimo needs them.</p></div>
+</div>
+</section>
+
+<section class="in sec demo" id="demo">
+<div>
+<h2>Play the demo</h2>
+<p>The first four chapters, free, for 64-bit Windows 10 and 11. No account and no installer.</p>
+<a class="btn" href="https://github.com/ertbaran/ertbaran.github.io/releases/download/thek-demo-0.1/TheK_Demo_Windows.zip">Download for Windows</a>
+<p class="note">ZIP file, 324 MB. Updated 25 December 2026.</p>
+<h3>To start</h3>
+<ol>
+<li>Right-click the ZIP and choose Extract All.</li>
+<li>Open the folder and run <b>TheK_Demo.exe</b>.</li>
+<li>The demo is not signed yet, so Windows may stop it the first time. Choose More info, then Run anyway.</li>
+<li>If it runs slowly, open Options, Display and set Graphics quality to Performance.</li>
+</ol>
+<h3>Tell us how it went</h3>
+<p>Where did you get stuck? What confused you? What stayed with you? Write to <a href="mailto:ert.baran@gmail.com?subject=The%20K%20demo%20feedback">ert.baran@gmail.com</a>. A screenshot helps.</p>
+</div>
+<div>
+<dl>
+<div><dt>Move</dt><dd>W A S D, or left stick</dd></div>
+<div><dt>Look</dt><dd>Mouse, or right stick</dd></div>
+<div><dt>Run</dt><dd>Shift, or press left stick</dd></div>
+<div><dt>Jump</dt><dd>Space, or A</dd></div>
+<div><dt>Interact, carry</dt><dd>E, or X</dd></div>
+<div><dt>Lift overhead</dt><dd>R, or Y</dd></div>
+<div><dt>Play empty box</dt><dd>Hold Ctrl, or press right stick</dd></div>
+<div><dt>Call out</dt><dd>Q, or LB</dd></div>
+<div><dt>Pause, settings</dt><dd>Esc, or Menu</dd></div>
+</dl>
+<p class="note">Controller buttons are Xbox names. The game is in English and Turkish.</p>
 </div>
 </section>
 
