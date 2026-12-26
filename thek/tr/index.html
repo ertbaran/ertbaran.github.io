@@ -98,6 +98,8 @@ figcaption b{display:block;font:500 1.4rem/1.2 "Chakra Petch","Segoe UI",sans-se
 .sec{padding:clamp(80px,10vw,150px) 0 0}
 .sec>h2{margin-bottom:clamp(28px,4vw,56px)}
 .act{margin-bottom:clamp(24px,3vw,40px)}
+.call{margin:clamp(36px,5vw,72px) 0 0;max-width:62ch}
+.asleep+.foe{margin-top:clamp(72px,10vw,150px)}
 .act h3,.acts h3{font-size:clamp(1.4rem,2vw,1.8rem)}
 .act p,.acts p{margin-top:10px;color:var(--soft)}
 .sec .next{font-size:clamp(1.6rem,3vw,2.4rem);margin-top:clamp(64px,7vw,104px)}
@@ -170,7 +172,7 @@ footer a{color:var(--shell)}
 <h2>Fabrikaya göre Kimo boş. Ama Kimo birini hatırlıyor.</h2>
 <div>
 <p>Kimo, The K adlı fabrikada üretilen binlerce kutudan biri. Makineler içinde hiç duygu bulamadı ve onu ezilmeye gönderdi.</p>
-<p>Yanıldılar. Kimo birini hatırlıyor ama kim olduğunu da neden hatırladığını da bilmiyor. Öğrenmek için önce kaçması, sonra fabrikanın hiçbir kutunun inmediği kadar derinine inmesi ve sonunda onu durdurması gerek.</p>
+<p>Yanıldılar. Kimo birini hatırlıyor ama kim olduğunu da neden hatırladığını da bilmiyor. Cevap fabrikanın altında, The K’nin hiç sözünü etmediği şeyle birlikte duruyor: Bunca his nereden geliyor?</p>
 </div>
 </section>
 
@@ -180,13 +182,13 @@ footer a{color:var(--shell)}
 <h2>The K eskiden her duyguyu satardı</h2>
 <div>
 <p>O zamanlar burada insanlar çalışır, ürettiklerini de insanlar alırdı. Duyguların bazısı gönüllü verilirdi. Bazısı değil.</p>
-<p>Şimdi hatta robotlar var, geriye birkaç insan çalışan kaldı. Satılan duygular giderek azalıyor ve kimse nedenini söylemiyor.</p>
+<p>Şimdi hatta robotlar var, geriye birkaç insan çalışan kaldı. His alınan insanların verebileceği her yıl azalıyor. Ama tanklar hiç boşalmıyor ve kimse nedenini söylemiyor.</p>
 </div>
 </section>
 
 <section class="in asleep">
-<img src="../img/sleeper.webp" width="1440" height="900" loading="lazy" alt="Kimo, mavi bir enerji hunisinin altında uyuyan birine camın ardından bakıyor">
-<div><h2>Duygular insanlardan alınıyor</h2><p>Tankların arkasında uyuyorlar. The K onların mutluluğunu, hüznünü, öfkesini ve korkusunu çekiyor, camda saklıyor ve kutulara basıyor.</p></div>
+<img src="../img/sleeper.webp" width="1440" height="900" loading="lazy" alt="Camın ardında uyuyan insanların önünde göstergeler duruyor">
+<div><h2>Duygular insanlardan alınıyor</h2><p>Tankların arkasında uyuyorlar. The K onların mutluluğunu, hüznünü, öfkesini ve korkusunu çekip kutulara basıyor. Her yatağın önündeki gösterge geriye ne kaldığını söylüyor ve hep düşüyor.</p></div>
 </section>
 
 <section class="in say">
@@ -198,7 +200,7 @@ footer a{color:var(--shell)}
 </section>
 
 <section class="home" id="memories">
-<div class="full"><img src="../img/tea.webp" width="1920" height="960" loading="lazy" alt="İki fincan konmuş mutfak masasında uyuyakalmış biri, arkasında fabrika görünüyor"></div>
+<div class="full"><img src="../img/tea.webp" width="1920" height="960" loading="lazy" alt="Fabrikanın içinde kurulmuş, iki fincanlı ve sandalyesi boş bir mutfak masası"></div>
 <div class="in">
 <div class="top"><h2>Ali eve hiç dönmedi. Eşi hâlâ iki fincan koyuyor.</h2><p>Anılar tek bir hikâyeyi parça parça anlatıyor. Beş parça demoda. Üçü fabrikanın derinliklerinde bekliyor.</p></div>
 <div class="pair">
@@ -211,6 +213,11 @@ footer a{color:var(--shell)}
 <div><h3>İkinci fincan</h3><p>Ali, çayı soğumadan döneceğini söylemişti. Eşi o çayı hâlâ her akşam dolduruyor.</p></div>
 </div>
 </div>
+</section>
+
+<section class="in asleep">
+<img src="../img/piece.webp" width="1440" height="900" loading="lazy" alt="Tuğla bir mahzende, kırılmış bir gün batımı resminin parçaları Kimo’nun çevresinde süzülüyor">
+<div><h2>Resmin bir parçası eksik</h2><p>Fabrikanın altında büyük bir resim dağılmış. Parçaları yanlarına yürüyen herkesten kaçıyor ama kimse bir kutudan korkmaz. Kıpırdamadan otur, gelsinler, sonra onları yerlerine götür.</p></div>
 </section>
 
 <section class="foe">
@@ -226,10 +233,11 @@ footer a{color:var(--shell)}
 <div><video src="../clip/press.mp4" poster="../clip/press.jpg" width="608" height="1080" muted loop playsinline preload="none" aria-label="Üzgün yüzlü bir kutu, duygu üretim hattında tankların önünden geçiyor"></video><h3>Hattı izle</h3><p>Kutular boş geliyor. Bir pres her birine mutluluk, hüzün, öfke ya da korku veriyor.</p></div>
 <div><video src="../clip/capsule.mp4" poster="../clip/capsule.jpg" width="608" height="1080" muted loop playsinline preload="none" aria-label="Kimo, büyük renkli pencerenin altında cam bir kapsülü başının üstünde tutuyor"></video><h3>Numuneyi aç</h3><p>Her kapsülde bir anı var. İçine gir, sonra hangi duygu olduğuna karar ver.</p></div>
 </div>
+<div class="act call"><h3>Kimo’nun verdiği geri gelir</h3><p>Kimo’nun yanındaki ışık bir pil değil, hissettiği şey. Kutulara seslenince bir kısmı onlara gider. Uyanıp cevap verdiklerinde geri gelir.</p></div>
 </section>
 
 <section class="in sec" id="chapters">
-<h2>On iki bölüm, tek soru: Kimo kimi hatırlıyor?</h2>
+<h2>On iki bölüm, tek soru: Bu fabrikanın hisleri neden hiç bitmiyor?</h2>
 <div class="act"><h3>Kaçış</h3><p class="names">1–4. bölümler, demoda oynanabilir</p><p>Kimo yalnızca çıkmak istiyor ve duyguların nereden geldiğini öğreniyor.</p></div>
 <ol class="ch">
 <li><img src="../img/disposal.webp" width="1280" height="720" loading="lazy" alt="Kimo, imha salonunun zemininde uyanık"><h3>İmha</h3><p>Kimo, ezilmeyi bekleyen kutuların arasında uyanıyor ve nöbetçilerden kaçıyor.</p></li>
@@ -260,8 +268,8 @@ footer a{color:var(--shell)}
 <div>
 <h2>Demoyu oyna</h2>
 <p>İlk dört bölüm, ücretsiz. 64 bit Windows 10 ve 11 için. Hesap açmak ya da kurulum yapmak gerekmiyor.</p>
-<a class="btn" href="https://github.com/ertbaran/ertbaran.github.io/releases/download/thek-demo-0.1/TheK_Demo_Windows.zip">Windows için indir</a>
-<p class="note">ZIP dosyası, 324 MB. Güncelleme: 25 Aralık 2026.</p>
+<a class="btn" href="https://github.com/ertbaran/ertbaran.github.io/releases/download/thek-demo-0.2/TheK_Demo_Windows.zip">Windows için indir</a>
+<p class="note">ZIP dosyası, 377 MB. Güncelleme: 26 Aralık 2026.</p>
 <h3>Başlamak için</h3>
 <ol>
 <li>ZIP dosyasına sağ tıkla ve Tümünü Ayıkla’yı seç.</li>

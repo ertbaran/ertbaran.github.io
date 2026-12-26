@@ -98,6 +98,8 @@ figcaption b{display:block;font:500 1.4rem/1.2 "Chakra Petch","Segoe UI",sans-se
 .sec{padding:clamp(80px,10vw,150px) 0 0}
 .sec>h2{margin-bottom:clamp(28px,4vw,56px)}
 .act{margin-bottom:clamp(24px,3vw,40px)}
+.call{margin:clamp(36px,5vw,72px) 0 0;max-width:62ch}
+.asleep+.foe{margin-top:clamp(72px,10vw,150px)}
 .act h3,.acts h3{font-size:clamp(1.4rem,2vw,1.8rem)}
 .act p,.acts p{margin-top:10px;color:var(--soft)}
 .sec .next{font-size:clamp(1.6rem,3vw,2.4rem);margin-top:clamp(64px,7vw,104px)}
@@ -170,7 +172,7 @@ footer a{color:var(--shell)}
 <h2>The factory says Kimo is empty. Kimo remembers someone.</h2>
 <div>
 <p>Kimo is a box, one of thousands made in a factory called The K. The machines found no feeling inside, so Kimo was sent to be crushed.</p>
-<p>They were wrong. Kimo remembers a person, but not who it is, or why. To find out, Kimo has to escape, then go deeper into the factory than any box has gone, and in the end stop it.</p>
+<p>They were wrong. Kimo remembers a person, but not who it is, or why. The answer lies under the factory, together with the one thing The K never speaks about: where all its feelings come from.</p>
 </div>
 </section>
 
@@ -180,13 +182,13 @@ footer a{color:var(--shell)}
 <h2>The K once sold every feeling there is</h2>
 <div>
 <p>People worked here then, and people bought what it made. Some of the feelings were given freely. Some were not.</p>
-<p>Now robots run the line and only a few human workers are left. Fewer and fewer feelings are for sale, and nobody says why.</p>
+<p>Now robots run the line and only a few human workers are left. The people it takes from have less to give every year. Yet the tanks never run dry, and nobody says why.</p>
 </div>
 </section>
 
 <section class="in asleep">
-<img src="img/sleeper.webp" width="1440" height="900" loading="lazy" alt="Kimo looks through glass at someone asleep under a funnel of blue energy">
-<div><h2>The feelings are taken from people</h2><p>They lie asleep behind the tanks. The K draws out their joy, sadness, anger and fear, stores it in glass, and presses it into boxes.</p></div>
+<img src="img/sleeper.webp" width="1440" height="900" loading="lazy" alt="Meters stand in front of the people asleep behind the glass of the ward">
+<div><h2>The feelings are taken from people</h2><p>They lie asleep behind the tanks. The K draws out their joy, sadness, anger and fear, and presses it into boxes. A meter by each bed shows how much is left. It only ever falls.</p></div>
 </section>
 
 <section class="in say">
@@ -198,7 +200,7 @@ footer a{color:var(--shell)}
 </section>
 
 <section class="home" id="memories">
-<div class="full"><img src="img/tea.webp" width="1920" height="960" loading="lazy" alt="Someone asleep at a kitchen table laid with two cups, the factory visible behind them"></div>
+<div class="full"><img src="img/tea.webp" width="1920" height="960" loading="lazy" alt="A kitchen table laid with two cups and an empty chair, standing inside the factory"></div>
 <div class="in">
 <div class="top"><h2>Ali never came home. His wife still sets out two cups.</h2><p>The memories tell one story, a piece at a time. Five of the pieces are in the demo. Three more wait deeper in the factory.</p></div>
 <div class="pair">
@@ -211,6 +213,11 @@ footer a{color:var(--shell)}
 <div><h3>The second cup</h3><p>Ali said he would be back before his tea got cold. His wife still pours it every evening.</p></div>
 </div>
 </div>
+</section>
+
+<section class="in asleep">
+<img src="img/piece.webp" width="1440" height="900" loading="lazy" alt="Pieces of a broken sunset picture drift around Kimo in a brick vault">
+<div><h2>The picture has a piece missing</h2><p>Below the factory, a great picture has come apart. Its pieces shy away from anyone who walks up to them, but nobody is afraid of a box. Sit still, let them come, and lead them home.</p></div>
 </section>
 
 <section class="foe">
@@ -226,10 +233,11 @@ footer a{color:var(--shell)}
 <div><video src="clip/press.mp4" poster="clip/press.jpg" width="608" height="1080" muted loop playsinline preload="none" aria-label="A box with a sad face rolls past the tanks on the emotion production line"></video><h3>Watch the line</h3><p>Boxes come in blank. A press gives each one joy, sadness, anger or fear.</p></div>
 <div><video src="clip/capsule.mp4" poster="clip/capsule.jpg" width="608" height="1080" muted loop playsinline preload="none" aria-label="Kimo holds a glass capsule overhead beneath a great stained window"></video><h3>Open a sample</h3><p>Each capsule holds a memory. Step inside, then decide what to call it.</p></div>
 </div>
+<div class="act call"><h3>What Kimo gives comes back</h3><p>The light on Kimo’s side is not a battery. It is what Kimo feels. Call out to the boxes and a part of it goes to them. When they wake and answer, it comes home.</p></div>
 </section>
 
 <section class="in sec" id="chapters">
-<h2>Twelve chapters, one question: who does Kimo remember?</h2>
+<h2>Twelve chapters, one question: why does this factory never run out?</h2>
 <div class="act"><h3>The escape</h3><p class="names">Chapters 1 to 4, playable in the demo</p><p>Kimo only wants to get out, and learns where the feelings come from.</p></div>
 <ol class="ch">
 <li><img src="img/disposal.webp" width="1280" height="720" loading="lazy" alt="Kimo awake on the disposal hall floor"><h3>Disposal</h3><p>Kimo wakes among the boxes waiting to be crushed, and slips away from the guards.</p></li>
@@ -260,8 +268,8 @@ footer a{color:var(--shell)}
 <div>
 <h2>Play the demo</h2>
 <p>The first four chapters, free, for 64-bit Windows 10 and 11. No account and no installer.</p>
-<a class="btn" href="https://github.com/ertbaran/ertbaran.github.io/releases/download/thek-demo-0.1/TheK_Demo_Windows.zip">Download for Windows</a>
-<p class="note">ZIP file, 324 MB. Updated 25 December 2026.</p>
+<a class="btn" href="https://github.com/ertbaran/ertbaran.github.io/releases/download/thek-demo-0.2/TheK_Demo_Windows.zip">Download for Windows</a>
+<p class="note">ZIP file, 377 MB. Updated 26 December 2026.</p>
 <h3>To start</h3>
 <ol>
 <li>Right-click the ZIP and choose Extract All.</li>
